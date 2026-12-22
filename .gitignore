@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+build/
+app/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+local.properties
+.DS_Store
+
+# Keystores & secrets
+*.jks
+*.keystore
+secrets.properties
+
+.kotlin/
+EXECUTION_PLAN.md
+FULL_DUPLEX_PLAN.md
+*.apk
+.env
+.env.*

@@ -1,0 +1,6 @@
+allprojects { p ->
+    p.plugins.withId("com.android.application") {
+        p.android.sourceSets.test.java.srcDir(p.rootProject.file("benchmarks/src"))
+        p.tasks.withType(Test).configureEach { testLogging { showStandardStreams = true } }
+    }
+}
