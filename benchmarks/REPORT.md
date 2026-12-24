@@ -1,4 +1,4 @@
-# Way4Dive 0.3.0-alpha · Basalt 流式动作实测
+# Way4Skydive 0.3.0-alpha · Basalt 流式动作实测
 
 Windows 主机直连测试用 OpenAI 兼容网关，模型为 `qwen4-35b-a3b-basalt`。两轮共 30 次请求，30 次都解析出 TAP，落点均在目标按钮内。没有连接安卓设备，未派发真实手势。
 

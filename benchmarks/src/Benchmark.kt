@@ -1,7 +1,7 @@
-package com.way4dive.app.llm
+package com.way4skydive.app.llm
 
-import com.way4dive.app.data.*
-import com.way4dive.app.stream.*
+import com.way4skydive.app.data.*
+import com.way4skydive.app.stream.*
 import java.util.Base64
 import kotlinx.coroutines.*
 import okhttp3.OkHttpClient

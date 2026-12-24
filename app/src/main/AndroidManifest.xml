@@ -22,7 +22,7 @@
     </queries>
 
     <application
-        android:name=".Way4DiveApp"
+        android:name=".Way4SkydiveApp"
         android:allowBackup="false"
         android:fullBackupContent="false"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -30,13 +30,13 @@
         android:label="@string/app_name"
         android:roundIcon="@drawable/ic_launcher"
         android:supportsRtl="true"
-        android:theme="@style/Theme.Way4Dive"
+        android:theme="@style/Theme.Way4Skydive"
         android:usesCleartextTraffic="true">
 
         <activity
             android:name=".MainActivity"
             android:exported="true"
-            android:theme="@style/Theme.Way4Dive">
+            android:theme="@style/Theme.Way4Skydive">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
@@ -44,7 +44,7 @@
         </activity>
 
         <service
-            android:name=".service.Way4DiveInputMethodService"
+            android:name=".service.Way4SkydiveInputMethodService"
             android:exported="true"
             android:label="@string/ime_name"
             android:permission="android.permission.BIND_INPUT_METHOD">
@@ -55,7 +55,7 @@
         </service>
 
         <service
-            android:name=".service.Way4DiveAccessibilityService"
+            android:name=".service.Way4SkydiveAccessibilityService"
             android:exported="false"
             android:label="@string/accessibility_service_label"
             android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">

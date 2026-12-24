@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.Way4Dive" parent="android:Theme.Material.NoActionBar">
+    <style name="Theme.Way4Skydive" parent="android:Theme.Material.NoActionBar">
         <item name="android:statusBarColor">#0A0E17</item>
         <item name="android:navigationBarColor">#0A0E17</item>
     </style>

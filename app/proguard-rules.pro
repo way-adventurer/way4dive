@@ -1,2 +1,2 @@
-# ProGuard rules for Way4Dive
--keep class com.way4dive.app.** { *; }
+# ProGuard rules for Way4Skydive
+-keep class com.way4skydive.app.** { *; }

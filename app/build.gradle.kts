@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.way4dive.app"
+    namespace = "com.way4skydive.app"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.way4dive.app"
+        applicationId = "com.way4skydive.app"
         minSdk = 30
         targetSdk = 35
         versionCode = 14

@@ -4,7 +4,7 @@ param([switch]$Build, [switch]$Install)
 $ErrorActionPreference = 'Stop'
 $project = Split-Path -Parent $PSScriptRoot
 $sdk = Join-Path $env:LOCALAPPDATA 'Android\Sdk'
-$tools = Join-Path $env:LOCALAPPDATA 'Way4Dive\Tools'
+$tools = Join-Path $env:LOCALAPPDATA 'Way4Skydive\Tools'
 $gradle = Join-Path $tools 'gradle-8.9'
 $latest = Join-Path $sdk 'cmdline-tools\latest'
 $manager = Join-Path $latest 'bin\sdkmanager.bat'

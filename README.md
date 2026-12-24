@@ -1,10 +1,10 @@
-# Way4Dive — 开源安卓版 OpenAI Skydive
+# Way4Skydive — 开源安卓版 OpenAI Skydive
 
 免 Root，动口不动手，用任意大模型帮你操作手机。
 
 <!-- Demo 视频 / GIF 占位：上传后在这里粘贴视频链接或插入 GIF。 -->
 
-[![立即下载 APK](https://img.shields.io/badge/立即下载_APK_↓-16803C?style=for-the-badge&logo=android&logoColor=white)](https://github.com/way-adventurer/way4dive/releases/latest/download/Way4Dive-v0.1.0-alpha.apk)
+[![立即下载 APK](https://img.shields.io/badge/立即下载_APK_↓-16803C?style=for-the-badge&logo=android&logoColor=white)](https://github.com/way-adventurer/Way4Skydive/releases/latest/download/Way4Skydive-v0.1.0-alpha.apk)
 
 **Android 11 及以上** · 下载后点开 APK 安装，无需 Root。
 
@@ -12,9 +12,9 @@
 
 ### 1. 开启权限
 
-打开 Way4Dive，在首页依次点「无障碍服务」「悬浮窗」「麦克风」旁的「去开启」。无障碍服务让它能帮你点击和滑动，悬浮窗让你在其他应用里也能叫它。
+打开 Way4Skydive，在首页依次点「无障碍服务」「悬浮窗」「麦克风」旁的「去开启」。无障碍服务让它能帮你点击和滑动，悬浮窗让你在其他应用里也能叫它。
 
-荣耀、小米等手机若提示「受限制的设置」，打开系统设置里的「应用详情 → Way4Dive」，点右上角 ⋮，选择「允许受限制的设置」，再回来开启权限。
+荣耀、小米等手机若提示「受限制的设置」，打开系统设置里的「应用详情 → Way4Skydive」，点右上角 ⋮，选择「允许受限制的设置」，再回来开启权限。
 
 ### 2. 填入自己的模型 API Key
 
@@ -32,7 +32,7 @@
 
 ### 4. 启动悬浮胶囊
 
-回首页点「启动 Way4Dive 悬浮胶囊」，切回桌面，点亮胶囊上的麦克风，看到青色声波就可以说话发送指令。
+回首页点「启动 Way4Skydive 悬浮胶囊」，切回桌面，点亮胶囊上的麦克风，看到青色声波就可以说话发送指令。
 
 执行中可以随时插话。比如刚说完调音量，马上改口说“等等，调到 20”，或直接说“停止”。
 
@@ -44,4 +44,4 @@
 2. 在项目根目录运行 `gradle :app:assembleDebug`。
 3. 安装 `app/build/outputs/apk/debug/app-debug.apk`。
 
-[MIT 许可](LICENSE) · 喜欢 Way4Dive，欢迎点个 Star ⭐
+[MIT 许可](LICENSE) · 喜欢 Way4Skydive，欢迎点个 Star ⭐

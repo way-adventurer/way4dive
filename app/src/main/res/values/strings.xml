@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Way4Dive</string>
-    <string name="ime_name">Way4Dive AI 键盘</string>
-    <string name="ime_ready">Way4Dive AI 输入就绪</string>
+    <string name="app_name">Way4Skydive</string>
+    <string name="ime_name">Way4Skydive AI 键盘</string>
+    <string name="ime_ready">Way4Skydive AI 输入就绪</string>
     <string name="ime_switch">切换键盘</string>
-    <string name="accessibility_service_label">Way4Dive AI 代操服务</string>
-    <string name="accessibility_service_description">允许 Way4Dive 读取屏幕界面元素、截取当前画面并模拟点击/滑动/输入，实现类似 OpenAI Skydive 的手机实时 AI 操作体验。</string>
+    <string name="accessibility_service_label">Way4Skydive AI 代操服务</string>
+    <string name="accessibility_service_description">允许 Way4Skydive 读取屏幕界面元素、截取当前画面并模拟点击/滑动/输入，实现类似 OpenAI Skydive 的手机实时 AI 操作体验。</string>
     <string name="telemetry">EYE %1$.1f fps  ·  %2$s  ·  DUPLEX %3$s\nTTFA %4$s ms  ·  OUT %5$s tok</string>
 </resources>
